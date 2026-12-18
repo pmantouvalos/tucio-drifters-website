@@ -123,7 +123,7 @@ const Footer = () => {
             © {new Date().getFullYear()} TUC.io Drifters. All rights reserved.
           </p>
           <p className="text-xs text-muted-foreground/60 font-rajdhani mt-2">
-            A SenseLab Research Team
+            A SenseLab Research Team /nPanagiotis Mantouvalos
           </p>
         </div>
       </div>
